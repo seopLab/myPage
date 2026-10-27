@@ -175,9 +175,9 @@ function makeWriteBox(title, detail) {
   detailBox.innerText = detail;
 }
 
-const years = [2020, 2021, 2022, 2023];
+const years = [2020, 2021, 2022, 2023, 2024];
 
-//? 2020 - 2023 박스
+//? 2020 - 2024 박스
 let box = [];
 
 const boxContainer = tagCreate("div");
@@ -212,7 +212,12 @@ const project = {
     title: ['Mungta', 'ChickenStock', 'smooD', 'WatermelonGame'],
     detail: ['지도 API를 이용한 강아지 산책 친구 만들어주는 ‘멍타’ 웹 서비스입니다.', '주식 입문자를 위한 주식 종목을 추천을 목적으로 만든 리액트 네이티브 앱입니다.', 'Tmap API를 활용하여 지도에서 선택한 시설 중 가까운 곳을 우선으로 빠르게 안내하는 서비스입니다.', 'Vite와 matter.js를 사용하여 같은 과일을 부딪혀 더 큰 과일을 만드는, 간단한 웹 게임입니다.'],
     link: ['https://childlike-dryer-fc8.notion.site/Project-C-bc47faeeb7354343b5c6b2d794251062?pvs=4', 'https://childlike-dryer-fc8.notion.site/Project-A-3-8347aeb01fe24d0d84e68c8a84dbf21f?pvs=4', 'https://childlike-dryer-fc8.notion.site/Project-B-D-4f1e89b04ac2425f8fddd53404ac2334?pvs=4', 'https://www.notion.so/2bc856fbaf6d48f599c1d6b9be5ac54c?pvs=4'],
-  }
+  },
+  project_2024: {
+    title: ['memoProject'],
+    detail: ['할 일을 적고 등록 후에 할 일 리스트를 체크할 수 있도록 하는 간단한 토이 프로젝트'],
+    link: ['https://www.notion.so/SpringBoot-ToyProject-Todo-List-e5e194d69dd64a1286baac3ce52ba0fc?pvs=4'],
+  } 
 }
 
 //* 모달 안에 컨텐츠 함수
@@ -304,6 +309,10 @@ for (let i = 0; i < box.length; i++) {
     } else if (i === 3) {
       for (let j = 0; j < project.project_2023.title.length; j++) {
         makeContent(modalContent, project.project_2023.title[j], project.project_2023.detail[j], project.project_2023.link[j]);
+      }
+    } else if (i === 4) {
+      for (let j = 0; j < project.project_2024.title.length; j++) {
+        makeContent(modalContent, project.project_2024.title[j], project.project_2024.detail[j], project.project_2024.link[j]);
       }
     }
   });
@@ -398,7 +407,7 @@ educationScore.innerText = educationObj.score;
 //* Skills Part
 const skillObj = {
   title: ["BackEnd", "FrontEnd", "Tools"],
-  backend: ["Node.js", "Python", "MySQL", "MongoDB"],
+  backend: ["Node.js", "Python", "Java", "SpringBoot", "MySQL", "MongoDB"],
   frontend: ["JavaScript", "TypeScript", "React", "ReactNative", "HTML", "CSS"],
   tool: ["Git, GitHub", "Slack", "Notion"],
 }
